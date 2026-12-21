@@ -61,7 +61,7 @@ const carouselData = [
     {
         title: 'Futur',
         text: `
-        <p>Un programme pilote de deux ans débutera par un premier module organisé dans le cadre des Itinéraires artistiques à Saint-Louis, en mai 2027, suivi d’un deuxième module au cours de la même année. Organisée en partenariat avec la Direction du Patrimoine culturel (DPC), la formation se déroulera au Centre de Recherche et de Documentation du Sénégal (CRDS) et à l’Université Gaston Berger (UGB).</p>
+        <p>Un programme pilote de deux ans débutera par un premier module organisé dans le cadre des Itinéraires artistiques à Saint-Louis, en mai 2027, suivi d’un deuxième module au cours de la même année. <strong class="color-turquoise">Organisée en partenariat avec la Direction du Patrimoine culturel (DPC), la formation se déroulera au Centre de Recherche et de Documentation du Sénégal (CRDS) et à l’Université Gaston Berger (UGB).</strong></p>
         <p>Un atelier de restauration sera aménagé afin de compléter les enseignements théoriques par une approche concrète et des interventions pratiques sur des œuvres issues des collections de l’État.</p>
         <p>La formation s’adresse aux étudiants en bachelor dans le domaine des métiers du patrimoine, aux conservateurs de musées, d’institutions et de fondations, ainsi qu’aux professionnels du secteur culturel et artistique et aux artistes du Sénégal et d’autres pays africains.</p>
         <button class="support-btn futur-btn">Nous soutenir</button>`,
@@ -1139,18 +1139,37 @@ function initIntroTitleReveal() {
     observer.observe(title)
 }
 
+function scrollToDonations() {
+    const targetSection = document.getElementById('soutenir')
+    if (!targetSection) return
+
+    const introLink = document.querySelector('.support-link[data-support="intro"]')
+    if (introLink) {
+        introLink.dispatchEvent(new MouseEvent('mouseenter', { bubbles: true }))
+    }
+
+    targetSection.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+    })
+}
+
 function initScrollAnchor() {
     const introBtn = document.querySelector('.intro-btn .support-btn')
     const targetSection = document.getElementById('soutenir')
 
     if (introBtn && targetSection) {
         introBtn.addEventListener('click', () => {
-            targetSection.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            })
+            scrollToDonations()
         })
     }
+
+    document.addEventListener('click', (event) => {
+        const futurBtn = event.target.closest('.futur-btn')
+        if (!futurBtn) return
+        event.preventDefault()
+        scrollToDonations()
+    })
 }
 
 function initSiteNavigation() {
