@@ -37,9 +37,12 @@ const carouselData = [
         text: `<p>En mai 2025, nous avons été invités à donner <span class="color-turquoise">un cours de sensibilisation sur les techniques artistiques</span> à <span class="color-turquoise">l’Ecole Nationale des Arts et Métiers de la Culture</span> à Dakar.</p>
         <p>Un mois plus tard, un voyage au Bénin pour participer au festival artistique des <span class="color-turquoise">Rencontres Contemporaines de Cotonou</span>. Dans son programme scientifique, nous avons dirigé <span class="color-turquoise">une Master Class traitant différentes thématiques autour des métiers d’art et des techniques artistiques</span>, réunissant une vingtaine d’artistes en résidence ou venus du Bénin et des pays avoisinants.</p>`,
         images: [
-            { src: '/img-project/Mai 2025_b.jpg', position: 'top' },
             { src: '/img-project/Ecole Nationale Arts_Mai 2025_3.jpg', position: 'top' },
-            '/img-project/Screenshot 2026-02-26 at 11.47.16.png'
+            { src: '/img-project/Mai 2025_b.jpg', position: 'top' },
+            '/img-project/Screenshot 2026-02-26 at 11.47.16.png',
+            '/img-project/Screenshot 2026-02-26 at 11.45.32.png',
+            '/img-project/Benin_Mai 2025_3.jpg',
+            { src: '/img-project/new/Masterclass Benin_Mai 2025.jpg', position: 'top' }
         ],
         date: 'Mai 2025'
     },
@@ -58,20 +61,18 @@ const carouselData = [
     {
         title: 'Futur',
         text: `
-        <p>Les objectifs pour 2026 :</p>
-        <ul>
-            <li>présenter le programme de formation en conservation-restauration d’œuvres d’art dans le programme scientifique et pédagogique du IN de la 16e édition de la Biennale de Dakar en novembre.</li>
-            <li>initier les protagonistes du secteur culturel et artistique du Sénégal et d’autres pays d’Afrique à la formation en conservation-restauration lors de deux semaines de cours intensifs à Dakar et Saint-Louis.</li>
-            <li>adapter en continu le contenu du projet aux besoins des acteurs du terrain.</li>
-
-                            <button class="support-btn futur-btn">Nous soutenir</button>
-
-        </ul>`,
+        <p>Un programme pilote de deux ans débutera par un premier module organisé dans le cadre des Itinéraires artistiques à Saint-Louis, en mai 2027, suivi d’un deuxième module au cours de la même année. Organisée en partenariat avec la Direction du Patrimoine culturel (DPC), la formation se déroulera au Centre de Recherche et de Documentation du Sénégal (CRDS) et à l’Université Gaston Berger (UGB).</p>
+        <p>Un atelier de restauration sera aménagé afin de compléter les enseignements théoriques par une approche concrète et des interventions pratiques sur des œuvres issues des collections de l’État.</p>
+        <p>La formation s’adresse aux étudiants en bachelor dans le domaine des métiers du patrimoine, aux conservateurs de musées, d’institutions et de fondations, ainsi qu’aux professionnels du secteur culturel et artistique et aux artistes du Sénégal et d’autres pays africains.</p>
+        <button class="support-btn futur-btn">Nous soutenir</button>`,
         images: [
-            '/img-project/Screenshot 2026-02-26 at 11.45.32.png',
-            '/img-project//Benin_Mai 2025_3.jpg',
-            { src: '/img-project/new/Masterclass Benin_Mai 2025.jpg', position: 'top' },
-
+            { src: '/img-project/Futur_groupe_CRDS_UGB.jpg', position: 'top' },
+            { src: '/img-project/Futur_groupe_etudiants.jpg', position: 'top' },
+            '/img-project/Futur_cours_tableau.jpg',
+            { src: '/img-project/Futur_observation_tableau.jpg', position: 'bottom' },
+            '/img-project/Futur_accrochage.jpg',
+            '/img-project/Futur_revers_tableau.jpg',
+            { src: '/img-project/Futur_manipulation_chassis.jpg', position: 'bottom' }
         ],
         date: 'Futur'
     }
